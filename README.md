@@ -216,6 +216,6 @@ transynq/
 The monitoring metrics, scenarios, and simplified threshold rules were informed by:
 - **IEEE C57.104-2019**: *Guide for the Interpretation of Gases Generated in Mineral Oil-Immersed Transformers* (dissolved hydrogen as an early indicator of partial discharge and arcing) — [IEEE Standard](https://standards.ieee.org/standard/C57_104-2019.html)
 - **IEC 60076-7**: *Power Transformers — Loading Guide for Mineral-Oil-Immersed Power Transformers* (top-oil vs. winding hot-spot temperature behavior) — [IEC Standard](https://webstore.iec.ch/publication/62459)
-- **IEEE C57.91-2011**: *Guide for Loading Mineral-Oil-Immersed Transformers and Step-Voltage Regulators* (thermal effects of sustained overload) — [IEEE Standard](https://standards.ieee.org/ieee/C57.91/4381/)
+- **IEEE C57.91-2011**: *Guide for Loading Mineral-Oil-Immersed Transformers and Step-Voltage Regulators* (thermal effects of sustained overload) — [IEEE Standard](https://standards.ieee.org/standard/C57_91-2011.html)
 
 All numerical thresholds in Transynq are **simplified educational values** selected for clear demonstration within a 3-second simulation loop. Production utility monitoring incorporates asset-specific nameplate ratings, ambient temperature baselines, and multi-gas diagnostic ratios (such as Duval Triangle or Rogers Ratios).
